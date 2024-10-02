@@ -23,5 +23,5 @@
     - leaves (and logs) either switch to dead variants (desaturated) or get removed slowly
     - LivingEntities get higher damage from ticks for greater intensity
     - a long-lasting status effect called radiation poisoning?
-  - radiation safety blocks
+  - radiation blocking blocks
   - Hazmat suit as an armor set
