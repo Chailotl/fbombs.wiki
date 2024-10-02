@@ -26,5 +26,5 @@
   - radiation blocking blocks (radiation gets placed originating from explosion source and slowly spreads if not blocked)
   - Hazmat suit as an armor set
   - [ ] contaminated material 
-    - BlockItems from Blocks which came from a radiation zone apply radiation poisoning effect if not carried with hazmat suit 
+    - BlockItems from Blocks which came from a radiation zone apply radiation poisoning effect if not carried with hazmat suit (blocks with inventories apply it to all their content if extracted) 
     - contaminated BlockItems emit small radiation zone when placed again
