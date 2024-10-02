@@ -24,8 +24,11 @@
     - leaves (and logs) either switch to dead variants (desaturated) or get removed slowly
     - LivingEntities get higher damage from ticks for greater intensity
     - a long-lasting status effect called radiation poisoning?
-  - radiation blocking blocks (radiation gets placed originating from explosion source and slowly spreads if not blocked)
-  - Hazmat suit as an armor set
+  - radiation blocking blocks (radiation gets placed originating from the explosion source and slowly spreads if not blocked)
+  - Hazmat suit as an armour set
   - [ ] contaminated material 
     - BlockItems from Blocks which came from a radiation zone apply radiation poisoning effect if not carried with hazmat suit (blocks with inventories apply it to all their content if extracted) 
-    - contaminated BlockItems emit small radiation zone when placed again
+    - contaminated BlockItems emit a small radiation zone when placed again
+- [ ] ACME content
+  - Typical TNT with placable gunpowder and a special lever. When pushed the ignition slowly travels to the TNT but then the lever explodes
+  - Explosive Trident, but when equipped with loyalty enchant, also damages user
