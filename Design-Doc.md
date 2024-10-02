@@ -18,7 +18,7 @@
   - Plays a server-wide sound, or at least very long range with falloff
 - [ ] Radiation system for nuclear explosives
   - intensity for each pos stored in PersistentState (e.g. `HashMap<BlockPos, Integer>`)
-  - flora (and fauna) slowly dies off in radiation?
+  - [ ] flora (and fauna) slowly dies off in radiation
     - grass blocks get replaced with coarse / rooted dirt and flowers, ferns, etc. get removed or replaced with dead bush
     - leaves (and logs) either switch to dead variants (desaturated) or get removed slowly
     - LivingEntities get higher damage from ticks for greater intensity
