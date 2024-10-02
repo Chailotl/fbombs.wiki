@@ -9,7 +9,10 @@
 
 - [ ] Nuke
   - Large explosion radius
-  - Mushroom cloud vfx through particles
+  - Mushroom cloud vfx with particles
   - Realistic sound travel would be neat but not necessary
 - [ ] Cat-splosion
-  - A silly take on the Dwarf Fortress cat-splosions, featuring a cluster of explosive cat mobs
+  - Silly take on the Dwarf Fortress cat-splosions, featuring a cluster of explosive cat mobs
+- [ ] Air raid siren
+  - Activated by redstone
+  - Plays a server-wide sound, or at least very long range with falloff
