@@ -29,6 +29,7 @@
   - [ ] contaminated material 
     - BlockItems from Blocks which came from a radiation zone apply radiation poisoning effect if not carried with hazmat suit (blocks with inventories apply it to all their content if extracted) 
     - contaminated BlockItems emit a small radiation zone when placed again
+    - Giger Counter item
 - [ ] ACME content
   - Typical TNT with placable gunpowder and a special lever. When pushed the ignition slowly travels to the TNT but then the lever explodes
   - Explosive Trident, but when equipped with loyalty enchant, also damages the user on comeback 
