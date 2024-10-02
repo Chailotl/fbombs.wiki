@@ -16,6 +16,7 @@
 - [ ] Air raid siren
   - Activated by redstone
   - Plays a server-wide sound, or at least very long range with falloff
+  - Thunderbolt 1000T Siren sound variants
 - [ ] Radiation system for nuclear explosives
   - intensity for each pos stored in PersistentState (e.g. `HashMap<BlockPos, Integer>`)
   - [ ] flora (and fauna) slowly dies off in radiation
