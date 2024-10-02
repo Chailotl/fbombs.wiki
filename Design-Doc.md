@@ -21,4 +21,5 @@
   - flora (and fauna) slowly dies off in radiation?
     - grass blocks get replaced with coarse / rooted dirt and flowers, ferns, etc. get removed or replaced with dead bush
     - leaves (and logs) either switch to dead variants (desaturated) or get removed slowly
-    - LivingEntities get higher damage from ticks for greater intensity and get a somewhat long-lasting status effect?
+    - LivingEntities get higher damage from ticks for greater intensity
+    - a long-lasting status effect called radiation poisoning?
