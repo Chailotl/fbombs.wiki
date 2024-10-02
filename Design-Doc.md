@@ -7,6 +7,9 @@
 
 ### Idea checklist
 
-These are the ideas we decided we want to implement
-
-- [ ] Nuke (with mushroom cloud and everything)
+- [ ] Nuke
+  - Large explosion radius
+  - Mushroom cloud vfx through particles
+  - Realistic sound travel would be neat but not necessary
+- [ ] Cat-splosion
+  - A silly take on the Dwarf Fortress cat-splosions, featuring a cluster of explosive cat mobs
