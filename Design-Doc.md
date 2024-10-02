@@ -31,4 +31,4 @@
     - contaminated BlockItems emit a small radiation zone when placed again
 - [ ] ACME content
   - Typical TNT with placable gunpowder and a special lever. When pushed the ignition slowly travels to the TNT but then the lever explodes
-  - Explosive Trident, but when equipped with loyalty enchant, also damages user
+  - Explosive Trident, but when equipped with loyalty enchant, also damages the user on comeback 
