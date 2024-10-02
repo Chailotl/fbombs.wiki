@@ -25,4 +25,4 @@
     - a long-lasting status effect called radiation poisoning?
   - radiation blocking blocks (radiation gets placed originating from explosion source and slowly spreads if not blocked)
   - Hazmat suit as an armor set
-  - BlockItems from Blocks which came from a radiation zone apply radiation poisoning effect if not carried with suit and emmit small radiation zone when placed again
+  - [ ] BlockItems from Blocks which came from a radiation zone apply radiation poisoning effect if not carried with suit and emmit small radiation zone when placed again
