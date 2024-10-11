@@ -12,7 +12,8 @@
   - Mushroom cloud vfx with particles
   - Realistic sound travel would be neat but not necessary
 - [ ] Splitable TNT
-  - tnt block is shearable and returns small throwable dynamite stick items. Sheared TNT blocks explode smaller based on left-over spits
+  - tnt block is shearable and explode smaller based on left-over spits
+  - sheared tnt block returns small throwable, bouncing dynamite stick item
 - [ ] Cat-splosion
   - Silly take on the Dwarf Fortress cat-splosions, featuring a cluster of explosive cat mobs
 - [ ] Air raid siren
