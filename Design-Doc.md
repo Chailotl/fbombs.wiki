@@ -11,7 +11,7 @@
   - Large explosion radius
   - Mushroom cloud vfx with particles
   - Realistic sound travel would be neat but not necessary
-- [ ] Splitable TNT
+- [x] Splitable TNT
   - tnt block is shearable and explode smaller based on left-over splits (interaction similar to cake block)
   - sheared tnt block returns small throwable, bouncing dynamite stick item
 - [ ] Cat-splosion
